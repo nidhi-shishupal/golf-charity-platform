@@ -1,9 +1,9 @@
-# Use Java 17
 FROM eclipse-temurin:17-jdk-alpine
 
-# Copy project files
 WORKDIR /app
 COPY . .
+
+RUN chmod +x mvnw
 
 # Build jar
 RUN ./mvnw clean package -DskipTests
