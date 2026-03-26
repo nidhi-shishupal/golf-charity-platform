@@ -1,0 +1,37 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+*.env
+
+# Node
+node_modules/
+dist/
+
+# Build
+target/
+
+# IDE
+.vscode/
+.idea/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# frontend env
+client/.env
+
+# backend secrets
+server/src/main/resources/application.properties
+
+# optional (safe)
+.env
+*.env
